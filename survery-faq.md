@@ -1,3 +1,5 @@
+# データ整理ボットへの回答方針 FAQ
+
 「新型コロナ調査ちゃん」からの質問で回答に困ったときに参照する FAQ です。  
 FAQ に載っていない範囲の質問があれば Slack の [#covid19-survey-qa](https://app.slack.com/client/T02FMV4EB/C011U5YG8S3) に質問してください。
 
