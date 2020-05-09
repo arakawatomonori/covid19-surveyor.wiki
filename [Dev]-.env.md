@@ -12,9 +12,9 @@ slack_channel=vscovid19
 ```
 
 ## environment が取り得る値
-- production … 本番環境でのみ使うべき
-- development … 開発者がローカル開発環境などでのみ使うべき
-- test … CircleCIなどテスト時のみ使うべき
+- production … 本番環境用
+- development … 開発作業時用
+- test … CircleCI等のテスト時
 
 開発作業時の environment の値は development に設定してください。
 
